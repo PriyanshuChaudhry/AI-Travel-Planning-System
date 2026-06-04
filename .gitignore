@@ -1,0 +1,23 @@
+# Virtual environment
+langgraph_env3/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Saved travel plans
+travel_plans/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
